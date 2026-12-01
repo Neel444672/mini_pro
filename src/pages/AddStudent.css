@@ -1,0 +1,107 @@
+
+.add-container {
+    min-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 15px;
+    background: linear-gradient(135deg, #667eea, #764ba2, #4facfe);
+    font-family: Arial, sans-serif;
+}
+
+.add-box {
+    width: 100%;
+    max-width: 480px;
+    padding: 40px;
+    background: white;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+    transition: 0.3s;
+}
+
+.add-box:hover {
+    transform: translateY(-5px);
+}
+
+.add-icon {
+    width: 75px;
+    height: 75px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 38px;
+    margin: 0 auto 15px;
+}
+
+.add-box h1 {
+    color: #312e81;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.add-subtitle {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.add-input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.add-input-group label {
+    display: block;
+    color: #334155;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 9px;
+}
+
+.add-input-group input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.add-input-group input:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.15);
+}
+
+.add-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #4f46e5, #9333ea);
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background: linear-gradient(90deg, #3730a3, #7e22ce);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(79, 70, 229, 0.3);
+}
+
+@media (max-width: 480px) {
+    .add-box {
+        padding: 30px 22px;
+    }
+
+    .add-box h1 {
+        font-size: 26px;
+    }
+}

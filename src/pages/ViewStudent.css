@@ -1,0 +1,142 @@
+
+.view-container {
+    min-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 15px;
+    background: linear-gradient(135deg, #667eea, #764ba2, #4facfe);
+    font-family: Arial, sans-serif;
+}
+
+.view-box {
+    width: 100%;
+    max-width: 500px;
+    padding: 40px;
+    background: white;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+    transition: 0.3s;
+}
+
+.view-box:hover {
+    transform: translateY(-5px);
+}
+
+.view-icon {
+    width: 75px;
+    height: 75px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 35px;
+    margin: 0 auto 15px;
+}
+
+.view-box h1 {
+    color: #312e81;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.view-subtitle {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.view-input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.view-input-group label {
+    display: block;
+    color: #334155;
+    font-weight: bold;
+    margin-bottom: 9px;
+    font-size: 14px;
+}
+
+.view-input-group input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.view-input-group input:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.15);
+}
+
+.view-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #4f46e5, #9333ea);
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.view-btn:hover {
+    background: linear-gradient(90deg, #3730a3, #7e22ce);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(79, 70, 229, 0.3);
+}
+
+.student-result {
+    margin-top: 30px;
+    padding: 25px;
+    background: #f8faff;
+    border-radius: 15px;
+    border-left: 5px solid #6366f1;
+    text-align: left;
+}
+
+.student-result h2 {
+    text-align: center;
+    color: #3730a3;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.student-detail {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 5px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #475569;
+    overflow-wrap: anywhere;
+}
+
+.student-detail strong {
+    color: #312e81;
+}
+
+@media (max-width: 480px) {
+    .view-box {
+        padding: 30px 20px;
+    }
+
+    .student-detail {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .view-box h1 {
+        font-size: 26px;
+    }
+}

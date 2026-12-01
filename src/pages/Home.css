@@ -1,0 +1,106 @@
+
+.home-container {
+    min-height: 80vh;
+    padding: 50px 30px;
+    background: linear-gradient(135deg, #e0f2fe, #eef2ff, #fce7f3);
+    text-align: center;
+}
+
+.hero-section {
+    max-width: 850px;
+    margin: 30px auto 60px;
+}
+
+.hero-section h1 {
+    font-size: 38px;
+    color: #1e3a8a;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.hero-section p {
+    font-size: 18px;
+    color: #475569;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.home-btn {
+    display: inline-block;
+    padding: 13px 30px;
+    background: linear-gradient(90deg, #2563eb, #7c3aed);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.home-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.3);
+}
+
+.home-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.home-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.home-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.home-card h2 {
+    font-size: 40px;
+    margin: 0 0 15px;
+}
+
+.home-card h3 {
+    color: #1e40af;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.home-card p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .home-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .home-container {
+        padding: 30px 15px;
+    }
+
+    .hero-section h1 {
+        font-size: 27px;
+    }
+
+    .hero-section p {
+        font-size: 15px;
+    }
+
+    .home-cards {
+        grid-template-columns: 1fr;
+    }
+}
